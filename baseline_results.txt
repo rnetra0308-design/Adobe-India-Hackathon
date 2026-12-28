@@ -1,0 +1,54 @@
+# Adobe India Hackathon – Week 1 Baseline Results
+
+**Student Name:** [Your Name]  
+**Department:** Computer Science and Engineering  
+**Domain:** Software Development & Cloud Technologies  
+**Week:** 1
+
+## 1. Current Knowledge
+
+- Programming Language: Python
+- Python Knowledge: Beginner level
+- Logical Thinking: Basic problem-solving knowledge
+- Programming Concepts: Variables, data types and input/output
+
+## 2. Tools and Environment
+
+- Operating System: Windows
+- IDE: Visual Studio Code
+- Programming Runtime: Python
+- Version Control: Git and GitHub
+
+## 3. Practical Activities
+
+- Practised Python variables and data types.
+- Learned input and output statements.
+- Practised conditional statements.
+- Learned basic loops.
+- Attempted beginner-level programming exercises.
+
+## 4. Baseline Assessment Results
+
+- Programming knowledge: Beginner level
+- Logical problem-solving: Basic level
+- Number of exercises attempted: [Enter actual number]
+- Number of exercises completed correctly: [Enter actual number]
+
+## 5. Challenges and Learning
+
+**Challenges:**
+- Understanding programming logic.
+- Writing correct Python syntax.
+- Applying conditions and loops in programs.
+
+**Learning:**
+- Improved understanding of Python fundamentals.
+- Gained practice in solving simple programming problems.
+
+## 6. Next Week's Plan
+
+- Practise arrays and strings.
+- Learn basic collections.
+- Understand functions and reusable modules.
+- Solve beginner-level programming problems.
+- Practise debugging errors.
