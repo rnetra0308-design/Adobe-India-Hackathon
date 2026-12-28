@@ -1,6 +1,6 @@
 # Adobe India Hackathon – Week 1 Baseline Results
 
-**Student Name:** [Your Name]  
+**Student Name:** NETRA R 
 **Department:** Computer Science and Engineering  
 **Domain:** Software Development & Cloud Technologies  
 **Week:** 1
